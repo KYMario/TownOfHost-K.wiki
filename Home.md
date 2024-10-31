@@ -1,0 +1,58 @@
+# Welcome!
+やぁ！TownOfHost-Kの追加要素が多くなってきたからREADMEだけじゃぁしんどいかなって思って<br>
+ここのページを作ったよ！<br>
+ちょっとずーつやってくぜ！<br>
+
+**DiscordServer**
+[![Discord](https://github.com/user-attachments/assets/8d73e6ff-e0f7-454e-89c1-679a9be25d70)](https://discord.gg/5DPqH8seFq)
+
+<p align="center"><a href="https://github.com/KYMario/TownOfHost-K/releases/"><img src="https://badgen.net/github/release/KYMario/TownOfHost-K"></a></p>
+
+## この Mod について
+
+この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"は一切関与していません。<br>
+この Mod の問題などに関して公式に問い合わせないでください。<br>
+
+この Mod はTOHに役職や機能など追加したModです
+TOH-Kで起きたバグは本家や他MODには報告しないでまずはkに報告してください。<br>
+
+また、TOH-Kに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/5DPqH8seFq)でのみ受け付けております。<br>
+
+機能面などを開発者にDMで聞くのは超大迷惑なので基本おやめください。<br>
+
+[本家TOHはこちら](https://github.com/tukasa0001/TownOfHost) TOH-K以外の説明を省いているので本家の役職などはこちらから
+
+## 開発者/サポーター
+
+　TownOfHost-K<br>
+　　[Twitter(X)](https://x.com/Tohkserver_k)<br>
+
+　暇な人 KY/けーわい<br>
+　　TOHKの開発者(いちばんえらいひと)<br>
+　　[Youtube](https://www.youtube.com/@MTGC_KY)<br>
+　　[Twitter(X)](https://x.com/ky_mario_ky)<br>
+　　[Bluesky](https://bsky.app/profile/kymario.bsky.social)<br>
+
+　タイガー<br>
+　　TOHKの開発者<br>
+　　[Youtube](https://www.youtube.com/@torataiga-)<br>
+　　[Twitter(X)](https://x.com/TVppJ90s9G2sPkq)<br>
+　　[Bluesky](https://bsky.app/profile/taiga1.bsky.social)<br>
+
+　夜藍<br>
+　　TOHKの開発者<br>
+　　[Youtube](https://www.youtube.com/@Yoran_Furan)<br>
+　　[Twitter(X)](https://x.com/Yoran_FuranOshi)<br>
+　　[Bluesky](https://bsky.app/profile/yoran-furanoshi.bsky.social)<br>
+
+　ねむa<br>
+　　TOHKの開発者、TOH-KBotの開発者<br>
+　　[Twitter(X)](https://x.com/nemu_adatoomou)<br>
+
+　はろん<br>
+　　TOHKの開発者<br>
+　　[Twitter(X)](https://x.com/HellWeen11)<br>
+
+　りぃりぃ<br>
+　　TOHKのサポーター<br>
+　　[Twitter(X)](https://x.com/rixirixi0202)<br>
