@@ -13,14 +13,13 @@
 この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"は一切関与していません。<br>
 この Mod の問題などに関して公式に問い合わせないでください。<br>
 
-この Mod はTOHに役職や機能など追加したModです
-TOH-Kで起きたバグは本家や他MODには報告しないでまずはkに報告してください。<br>
+この Mod は[TownOfHost](https://github.com/tukasa0001/TownOfHost)に役職や機能など追加したModです
+TownOfHost-K で起きたバグは本家や他MODには報告しないでまずはTownOfHost-Kに報告してください。<br>
 
-また、TOH-Kに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/5DPqH8seFq)でのみ受け付けております。<br>
+また、TownOfHost-Kに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/5DPqH8seFq)でのみ受け付けております。<br>
+[[バグ報告の仕方]]<br>
 
 機能面などを開発者にDMで聞くのは超大迷惑なので基本おやめください。<br>
-
-[本家TOHはこちら](https://github.com/tukasa0001/TownOfHost) TOH-K以外の説明を省いているので本家の役職などはこちらから
 
 ## 開発者/サポーター
 
