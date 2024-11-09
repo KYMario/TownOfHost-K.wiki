@@ -10,48 +10,53 @@
 
 ## この Mod について
 
-この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"は一切関与していません。<br>
-この Mod の問題などに関して公式に問い合わせないでください。<br>
+このModは非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"は一切関与していません。<br>
+このModの問題などに関して公式に問い合わせないでください。<br>
 
-この Mod は[TownOfHost](https://github.com/tukasa0001/TownOfHost)に役職や機能など追加したModです
-TownOfHost-K で起きたバグは本家や他MODには報告しないでまずはTownOfHost-Kに報告してください。<br>
+このModは[TownOfHost](https://github.com/tukasa0001/TownOfHost)に役職や機能など追加したModです<br>
+TownOfHost-Kで起きたバグは本家や他MODには報告しないでまずはTownOfHost-Kに報告してください。<br>
 
 また、TownOfHost-Kに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/5DPqH8seFq)でのみ受け付けております。<br>
 [[バグ報告の仕方]]<br>
 
 機能面などを開発者にDMで聞くのは超大迷惑なので基本おやめください。<br>
 
+## 外部リンク
+**リリース情報や提案受付、バグ報告を受け付けております!!**<br>
+・[Discord](https://discord.gg/5DPqH8seFq)<br>
+
+**開発状況等をつぶやくかも...?**<br>
+・[TownOfHost-K Twitter(X)](https://twitter.com/Tohkserver_k)<br>
+
+> 各開発者のyoutubeやTwitter,BlueSkyで開発状況が発信されているかも...?
+
 ## 開発者/サポーター
-
-　TownOfHost-K<br>
-　　[Twitter(X)](https://x.com/Tohkserver_k)<br>
-
 　暇な人 KY/けーわい<br>
 　　TOHKの開発者(いちばんえらいひと)<br>
 　　[Youtube](https://www.youtube.com/@MTGC_KY)<br>
-　　[Twitter(X)](https://x.com/ky_mario_ky)<br>
+　　[Twitter(X)](https://twitter.com/ky_mario_ky)<br>
 　　[Bluesky](https://bsky.app/profile/kymario.bsky.social)<br>
 
 　タイガー<br>
 　　TOHKの開発者<br>
 　　[Youtube](https://www.youtube.com/@torataiga-)<br>
-　　[Twitter(X)](https://x.com/TVppJ90s9G2sPkq)<br>
+　　[Twitter(X)](https://twitter.com/TVppJ90s9G2sPkq)<br>
 　　[Bluesky](https://bsky.app/profile/taiga1.bsky.social)<br>
 
 　夜藍<br>
 　　TOHKの開発者<br>
 　　[Youtube](https://www.youtube.com/@Yoran_Furan)<br>
-　　[Twitter(X)](https://x.com/Yoran_FuranOshi)<br>
+　　[Twitter(X)](https://twitter.com/Yoran_FuranOshi)<br>
 　　[Bluesky](https://bsky.app/profile/yoran-furanoshi.bsky.social)<br>
 
 　ねむa<br>
 　　TOHKの開発者、TOH-KBotの開発者<br>
-　　[Twitter(X)](https://x.com/nemu_adatoomou)<br>
+　　[Twitter(X)](https://twitter.com/nemu_adatoomou)<br>
 
 　はろん<br>
 　　TOHKの開発者<br>
-　　[Twitter(X)](https://x.com/HellWeen11)<br>
+　　[Twitter(X)](https://twitter.com/HellWeen11)<br>
 
 　りぃりぃ<br>
 　　TOHKのサポーター<br>
-　　[Twitter(X)](https://x.com/rixirixi0202)<br>
+　　[Twitter(X)](https://twitter.com/rixirixi0202)<br>
