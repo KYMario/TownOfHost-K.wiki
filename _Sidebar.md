@@ -1,7 +1,5 @@
-
-<details>
-<summary>役職</summary>
-
+***
+### 役職一覧
 <details>
 <summary>　インポスター陣営</summary>
 
@@ -203,7 +201,8 @@
 
 </details>
 
-</details>
+***
+
 
 [[バグ報告の仕方]]<br>
 [[ワンクリックボタン]]<br>
