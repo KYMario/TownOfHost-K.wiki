@@ -74,7 +74,6 @@
 
 </details>
 
-
 <details>
 
 <summary>　クルーメイト陣営</summary>
