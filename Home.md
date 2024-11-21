@@ -21,6 +21,15 @@ TownOfHost-Kで起きたバグは本家や他MODには報告しないでまず�
 
 機能面などを開発者にDMで聞くのは超大迷惑なので基本おやめください。<br>
 
+## TownOfHost-Kってなんだい?
+他のAmongUsのModとはまた一味違った、斬新で独特な機能や役職が多いModです。<br>
+
+HostModなので部屋主のみModを導入すれば、<br>
+参加者はModを導入する必要もカスタムサーバー追加等の面倒な手間なしで<br>
+導入者が部屋を建て、その部屋に入ることでTownOfHost-Kを遊ぶことができます！<br>
+
+詳しい仕様などは[Wiki](https://github.com/KYMario/TownOfHost-K/wiki)やゲーム内確認できます<br>
+
 ## 外部リンク
 **リリース情報や提案受付、バグ報告を受け付けております!!**<br>
 ・[Discord](https://discord.gg/5DPqH8seFq)<br>
