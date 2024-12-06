@@ -275,3 +275,13 @@
 </details>
 
 ***
+
+<details>
+<summary>その他</summary>
+
+- [[WebHook]]
+- [[テンプレート]]
+- [[クライアント設定]]
+- [[読み上げ機能]]
+
+</details>
