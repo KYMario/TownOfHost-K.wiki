@@ -69,3 +69,6 @@ HostModなので部屋主のみModを導入すれば、<br>
 　りぃりぃ<br>
 　　TOHKのサポーター<br>
 　　[Twitter(X)](https://twitter.com/rixirixi0202)<br>
+
+## Info
+★最終更新バージョン519.25.11
