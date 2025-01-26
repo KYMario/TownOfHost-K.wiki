@@ -42,7 +42,7 @@ HostModなので部屋主のみModを導入すれば、<br>
 ## 開発者/サポーター
 　暇な人 KY/けーわい<br>
 　　TOHKの開発者(いちばんえらいひと)<br>
-　　[Youtube](https://www.youtube.com/@MTGC_KY)<br>
+　　[Youtube](https://www.youtube.com/@KYMario_ky)<br>
 　　[Twitter(X)](https://twitter.com/ky_mario_ky)<br>
 　　[Bluesky](https://bsky.app/profile/kymario.bsky.social)<br>
 
