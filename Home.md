@@ -71,4 +71,4 @@ HostModなので部屋主のみModを導入すれば、<br>
 　　[Twitter(X)](https://twitter.com/rixirixi0202)<br>
 
 ## Info
-★最終更新バージョン51.10.27.12
+★最終更新バージョン51.10.28.22
