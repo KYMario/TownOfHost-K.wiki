@@ -1,7 +1,7 @@
 # Welcome!
-やぁ！TownOfHost-Kの追加要素が多くなってきたからREADMEだけじゃぁしんどいかなって思って<br>
-ここのページを作ったよ！<br>
-ちょっとずーつやってくぜ！<br>
+TownOfHost-KのWikiにようこそ！<br>
+ここではKの仕様だったり役職だったり追加要素を紹介する場所だよ！<br>
+9割夜藍が作業してるので誤字脱字があるかもです！ご了承ください！<br>
 
 **DiscordServer**
 [![Discord](https://github.com/user-attachments/assets/8d73e6ff-e0f7-454e-89c1-679a9be25d70)](https://discord.gg/5DPqH8seFq)
