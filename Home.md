@@ -30,10 +30,6 @@ HostModなので部屋主のみModを導入すれば、<br>
 
 詳しい仕様などは[Wiki](https://github.com/KYMario/TownOfHost-K/wiki)やゲーム内確認できます<br>
 
-## イベント
-【予告】
-10/31 ~ TownOfHost-K 2周年<br>
-
 ## 外部リンク
 **リリース情報や提案受付、バグ報告を受け付けております!!**<br>
 ・[Discord](https://discord.gg/5DPqH8seFq)<br>
