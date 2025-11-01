@@ -1,12 +1,11 @@
 # Welcome!
 TownOfHost-KのWikiにようこそ！<br>
 ここではKの仕様だったり役職だったり追加要素を紹介する場所だよ！<br>
-9割夜藍が作業してるので誤字脱字があるかもです！ご了承ください！<br>
+誤字脱字があった場合はDiscord鯖で教えてくだサイ...<br>
 
-**DiscordServer**
-[![Discord](https://github.com/user-attachments/assets/8d73e6ff-e0f7-454e-89c1-679a9be25d70)](https://discord.gg/5DPqH8seFq)
+[![Discord](https://github.com/user-attachments/assets/8b2adc89-dc50-469c-a20a-8ed6d03d42c6)](https://discord.gg/5DPqH8seFq)
 
-<p align="center"><a href="https://github.com/KYMario/TownOfHost-K/releases/"><img src="https://badgen.net/github/release/KYMario/TownOfHost-K"></a></p>
+<p align="left"><a href="https://github.com/KYMario/TownOfHost-K/releases/"><img src="https://badgen.net/github/release/KYMario/TownOfHost-K"></a></p>
 
 ## この Mod について
 
