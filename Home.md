@@ -3,6 +3,10 @@ TownOfHost-KのWikiにようこそ！<br>
 ここではKの仕様だったり役職だったり追加要素を紹介する場所だよ！<br>
 誤字脱字があった場合はDiscord鯖で教えてくだサイ...<br>
 
+[English Version](https://github.com/KYMario/TownOfHost-K/wiki/Home_EN)<br>
+※ Currently, the wiki does not support languages other than Japanese.<br>
+Please refer to the in-game explanations.<br>
+
 [![Discord](https://github.com/user-attachments/assets/8b2adc89-dc50-469c-a20a-8ed6d03d42c6)](https://discord.gg/5DPqH8seFq)
 
 <p align="left"><a href="https://github.com/KYMario/TownOfHost-K/releases/"><img src="https://badgen.net/github/release/KYMario/TownOfHost-K"></a></p>
@@ -68,6 +72,3 @@ HostModなので部屋主のみModを導入すれば、<br>
 　りぃりぃ<br>
 　　TOH-Kのサポーター<br>
 　　[Twitter(X)](https://twitter.com/rixirixi0202)<br>
-
-## Info
-★最終更新バージョン51.14.31.11
