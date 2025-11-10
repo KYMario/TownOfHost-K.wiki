@@ -21,7 +21,6 @@ EnglishPage => **[[Home_EN]]**<br>
 - [[NeutralKiller]]<br>
 
 ***
-**[[RoleList]]**
 <details>
 <summary>　ImpostorTeam</summary>
 
@@ -75,7 +74,6 @@ EnglishPage => **[[Home_EN]]**<br>
 - [[Amnesiac]]
 - [[BorderKiller]]
 - [[Decrescendo]]
-- [[ImpostorRole-Option]]
 
 </details>
 <details>
@@ -156,7 +154,6 @@ EnglishPage => **[[Home_EN]]**<br>
 - [[VentMaster]]
 - [[VentOpener]]
 - [[VentHunter]]
-- [[CrewmateOption]]
 
 </details>
 
@@ -262,7 +259,6 @@ EnglishPage => **[[Home_EN]]**<br>
 - [[GhostReseter]]
 - [[GhostRumour]]
 - [[GuadianAngel]]
-- [[GhostRoleOption]]
 
 </details>
 <details>
@@ -326,7 +322,6 @@ EnglishPage => **[[Home_EN]]**<br>
 
 - [[WebHook_EN]]
 - [[Template]]
-- [[ClientOption]]
 - [[DenyName/BANList/WhiteList]]
 - [[OutroSave]]
 - [[Statistics]]
