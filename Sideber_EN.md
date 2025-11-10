@@ -213,7 +213,7 @@ EnglishPage => **[[Home_EN]]**<br>
 
 <summary>　Add-on</summary>
 
-- [[徒党]]
+- [[Faction]]
 - [[Amanojaku]]
 - [[LastImpostor]]
 - [[LastNeutral]]
