@@ -1,6 +1,6 @@
 # Welcome!
 Welcome to the TownOfHost-K Wiki!<br>
-This is where we introduce K's specifications, roles, and additional features!<br>
+This is where we introduce TownOfHost-K specifications, roles, and additional features!<br>
 If you spot any typos or errors, please let us know on the Discord server...<br>
 
 ※Currently, the wiki does not support languages other than Japanese.<br>
