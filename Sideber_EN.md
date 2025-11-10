@@ -1,5 +1,3 @@
-Wiki ModVersion：51.14.31.11
-****
 JapanesePage => **[[Home]]**<br>
 EnglishPage => **[[Home_EN]]**<br>
 
