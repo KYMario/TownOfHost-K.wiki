@@ -47,19 +47,16 @@ HostModなので部屋主のみModを導入すれば、<br>
 　　TOH-Kの開発者,最高責任者(いちばんえらいひと)<br>
 　　[Youtube](https://www.youtube.com/@KYMario_ky)<br>
 　　[Twitter(X)](https://twitter.com/ky_mario_ky)<br>
-　　[Bluesky](https://bsky.app/profile/kymario.bsky.social)<br>
 
 　タイガー<br>
 　　TOH-Kの開発者<br>
 　　[Youtube](https://www.youtube.com/@torataiga-)<br>
 　　[Twitter(X)](https://twitter.com/TVppJ90s9G2sPkq)<br>
-　　[Bluesky](https://bsky.app/profile/taiga1.bsky.social)<br>
 
 　夜藍<br>
 　　TOH-Kの開発者<br>
 　　[Youtube](https://www.youtube.com/@Yoran_Furan)<br>
 　　[Twitter(X)](https://twitter.com/Yoran_FuranOshi)<br>
-　　[Bluesky](https://bsky.app/profile/yoran-furanoshi.bsky.social)<br>
 
 　ねむa<br>
 　　TOH-Kの開発者、TOH-KBotの開発者<br>
