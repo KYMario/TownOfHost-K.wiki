@@ -371,3 +371,4 @@ EnglishPage => **[[Home_EN]]**<br>
 ↑ Fork等でresouseの<br>
 　 画像を利用時、読むこと。<br>
 - [[Forkについて]]
+- [[移植等について]]
